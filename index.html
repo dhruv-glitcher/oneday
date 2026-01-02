@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OneDay - Plan Less. Execute More.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="container">
+            <h1>OneDay</h1>
+            <p class="subtitle">Plan less. Execute more.</p>
+            <p class="philosophy">
+                You don’t need endless to-do lists. You need one meaningful day.
+                Locked. Focused. Executed.
+            </p>
+        </div>
+    </header>
+
+    <!-- FORM SECTION -->
+    <section class="form-section">
+        <div class="container">
+            <div class="card">
+                <h2>Define Your Day</h2>
+
+                <form id="onedayForm">
+                    <div class="form-group">
+                        <label for="mainGoal">One main goal</label>
+                        <input type="text" id="mainGoal" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="task1">Task 1</label>
+                        <input type="text" id="task1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="task2">Task 2</label>
+                        <input type="text" id="task2" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="task3">Task 3</label>
+                        <input type="text" id="task3" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="focusTime">Focus hours</label>
+                        <input type="range" id="focusTime" min="1" max="12" value="4">
+                        <div id="sliderValue">4 hours</div>
+                    </div>
+
+                    <button type="submit" class="commit-btn" id="lockButton">
+                            <span class="btn-text">Lock My Day</span>
+                            <span class="btn-loader"></span>
+                    </button>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCKED PLAN -->
+    <section class="locked-plan" id="lockedPlan">
+        <div class="container">
+            <div class="card">
+                <h2>🔒 Day Locked</h2>
+                <p>No edits. No changes. Execute.</p>
+
+                <div class="plan-item">
+                    <h3>Main Goal</h3>
+                    <p id="displayGoal"></p>
+                </div>
+
+                <div class="plan-item">
+                    <h3>Focus Time</h3>
+                    <p id="displayFocusTime"></p>
+                </div>
+
+                <div class="plan-item">
+                    <h3>Task 1</h3>
+                    <p id="displayTask1"></p>
+                </div>
+
+                <div class="plan-item">
+                    <h3>Task 2</h3>
+                    <p id="displayTask2"></p>
+                </div>
+
+                <div class="plan-item">
+                    <h3>Task 3</h3>
+                    <p id="displayTask3"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button class="btn reset-btn" id="resetButton">
+    Reset Day
+</button>
+
+
+     <!-- TIMER -->
+<div class="plan-item">
+    <h3>Focus Timer</h3>
+    <p id="timerDisplay">00:00:00</p>
+</div>
+
+<button class="btn finish-btn" id="finishButton" disabled>
+    Finish Session
+</button>
+
+<!-- QUOTE -->
+<p class="quote" id="quote"></p>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>OneDay © 2026 — Built by Dhruv</p>
+        <p class="disclaimer">No data stored. Runs entirely in your browser.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
